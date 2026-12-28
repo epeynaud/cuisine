@@ -1,0 +1,24 @@
+project:
+  type: website
+
+from: markdown+emoji
+
+website:
+  title: "Au fil des saisons"
+  search: true
+  navbar:
+    left:
+      - text: "Recettes"
+        href: index.qmd
+
+page-footer:
+    center: "© 2026 Emilie Peynaud"
+
+lang: fr
+
+format:
+  html:
+    theme:
+      light: minty
+      dark: [minty, sombre.scss]
+    toc: true

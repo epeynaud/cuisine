@@ -1,0 +1,9 @@
+---
+title: "Mes recettes"
+listing:
+  contents: recettes # dossier à parcourir
+  type: grid # affichage en vignettes
+  categories: true # filtrage par catégories (définies dans l'ent^te yml des recettes
+  sort: title # ordre alphabétique
+---
+Tout est là. Prochaines recettes à venir : les cookies, le tajine, les gauffres, le crumble à la pomme.
