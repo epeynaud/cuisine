@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Mes recettes",
+    "section": "",
+    "text": "Tout est là. Prochaines recettes à venir : les cookies, le tajine, les gauffres, le crumble à la pomme.\n\n\n\n\n\n\n\n\n\n\n\n\nBûche chocolat, praliné, et coeur coulant à la vanille\n\n\n\nhiver\n\ndessert\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPâte brisée\n\n\n\nbase\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAucun article correspondant"
+  },
+  {
     "objectID": "recettes/pate-brisee.html",
     "href": "recettes/pate-brisee.html",
     "title": "Pâte brisée",
@@ -26,13 +33,6 @@
     "title": "Pâte brisée",
     "section": "Notes",
     "text": "Notes\nPour l’eau, c’est plutôt moins qu’un verre. Ne pas tout verser d’un coup y aller petit à petit."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Mes recettes",
-    "section": "",
-    "text": "Tout est là. Prochaines recettes à venir : les cookies, le tajine, les gauffres, le crumble à la pomme.\n\n\n\n\n\n\n\n\n\n\n\n\nBûche chocolat, praliné, et coeur coulant à la vanille\n\n\n\nautomne\n\ndessert\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPâte brisée\n\n\n\nbase\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAucun article correspondant"
   },
   {
     "objectID": "recettes/buche-praline-choco-vanille.html",
