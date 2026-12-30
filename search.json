@@ -4,7 +4,28 @@
     "href": "index.html",
     "title": "Mes recettes",
     "section": "",
-    "text": "Tout est là. Prochaines recettes à venir : les cookies, le tajine, les gauffres, le crumble à la pomme.\n\n\n\n\n\n\n\n\n\n\n\n\nBûche chocolat, praliné, et coeur coulant à la vanille\n\n\n\nhiver\n\ndessert\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPâte brisée\n\n\n\nbase\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAucun article correspondant"
+    "text": "Tout est là. Prochaines recettes à venir : les cookies, le tajine, le crumble à la pomme.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBûche chocolat, praliné, et coeur coulant à la vanille\n\n\n\nhiver\n\ndessert\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGaufres (de Cyril Lignac)\n\n\n\ndessert\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPâte brisée\n\n\n\nbase\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAucun article correspondant"
+  },
+  {
+    "objectID": "recettes/gaufres.html",
+    "href": "recettes/gaufres.html",
+    "title": "Gaufres (de Cyril Lignac)",
+    "section": "",
+    "text": "Cette recette ne nécessite pas de monter les blancs en neige."
+  },
+  {
+    "objectID": "recettes/gaufres.html#ingredients",
+    "href": "recettes/gaufres.html#ingredients",
+    "title": "Gaufres (de Cyril Lignac)",
+    "section": "📝 Ingredients",
+    "text": "📝 Ingredients\n\n250 g de farine\n2 oeufs\n50 g de beurre\n40 g de sucre\n50 cl de lait\n1 pincé de sel\n1 sachet de levure"
+  },
+  {
+    "objectID": "recettes/gaufres.html#préparation-pas-besoin-de-monter-les-blanc-en-neige",
+    "href": "recettes/gaufres.html#préparation-pas-besoin-de-monter-les-blanc-en-neige",
+    "title": "Gaufres (de Cyril Lignac)",
+    "section": "🧑‍🍳 Préparation : pas besoin de monter les blanc en neige",
+    "text": "🧑‍🍳 Préparation : pas besoin de monter les blanc en neige\n\nMélanger les ingrédients secs : farine, levure et sucre. Fouetter les oeufs et les ajouter aux ingrédients sec. Ajouter le lait petit à petit en remuant. Faire fondre le beurre et l’incorporer à la pâte. Ajouter une pincer de sel. Laisser la pâte reposer une heure au frigo.\nFaire chauffer le gaufrier, le graisser et y verser la pâte. Laisser cuire le temps préconisé par l’appareil.\nLaisser refroidir les gaufres. Les saupoudrer de sucre glace, ou étaler de la confiture ou du Nutella selon le goût."
   },
   {
     "objectID": "recettes/pate-brisee.html",
@@ -39,14 +60,14 @@
     "href": "recettes/buche-praline-choco-vanille.html",
     "title": "Bûche chocolat, praliné, et coeur coulant à la vanille",
     "section": "",
-    "text": "Moule à bûche\nMoule à insert\nRobot “blender”\nMoule à cake\nPichet (ou verre haut)\nMixeur plongeant\nThermomètre de cuisine (on peut s’en sortir sans)"
+    "text": "🚩 proportion très large pour une seule bûche.."
   },
   {
     "objectID": "recettes/buche-praline-choco-vanille.html#matériel",
     "href": "recettes/buche-praline-choco-vanille.html#matériel",
     "title": "Bûche chocolat, praliné, et coeur coulant à la vanille",
-    "section": "",
-    "text": "Moule à bûche\nMoule à insert\nRobot “blender”\nMoule à cake\nPichet (ou verre haut)\nMixeur plongeant\nThermomètre de cuisine (on peut s’en sortir sans)"
+    "section": "Matériel",
+    "text": "Matériel\n\nMoule à bûche\nMoule à insert\nRobot “blender”\nMoule à cake\nPichet (ou verre haut)\nMixeur plongeant\nThermomètre de cuisine (on peut s’en sortir sans)"
   },
   {
     "objectID": "recettes/buche-praline-choco-vanille.html#pour-les-courses",
