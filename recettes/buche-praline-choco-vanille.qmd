@@ -4,6 +4,8 @@ categories: [hiver, dessert]
 source: https://chocacaothe.fr/buche-de-noel-chocolat-au-lait-noisette-et-vanille/
 ---
 
+:triangular_flag_on_post: proportion très large pour une seule bûche..
+
 ## Matériel
 
 - Moule à bûche
