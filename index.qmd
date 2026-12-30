@@ -6,4 +6,4 @@ listing:
   categories: true # filtrage par catégories (définies dans l'ent^te yml des recettes
   sort: title # ordre alphabétique
 ---
-Tout est là. Prochaines recettes à venir : les cookies, le tajine, les gauffres, le crumble à la pomme.
+Tout est là. Prochaines recettes à venir : les cookies, le tajine, le crumble à la pomme.
