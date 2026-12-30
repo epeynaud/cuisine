@@ -19,6 +19,6 @@ lang: fr
 format:
   html:
     theme:
-      light: minty
-      dark: [minty, sombre.scss]
+      light: sketchy
+      dark: [sketchy, sombre.scss]
     toc: true
