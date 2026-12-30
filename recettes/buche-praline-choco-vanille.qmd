@@ -2,6 +2,7 @@
 title: "Bûche chocolat, praliné, et coeur coulant à la vanille"
 categories: [hiver, dessert]
 source: https://chocacaothe.fr/buche-de-noel-chocolat-au-lait-noisette-et-vanille/
+image: ../img/buche.jpg
 ---
 
 :triangular_flag_on_post: proportion très large pour une seule bûche..
